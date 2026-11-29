@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hero Section Test Options</title>
+    
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        /* ==========================================
+           BASE VARIABLES & RESET (From your main site)
+           ========================================== */
+        :root {
+            --dark-color: #222831;
+            --white-color: #ffffff;
+            --accent-color: #00ADB5;
+            --accent-color-light: rgba(0, 173, 181, 0.15);
+            --accent-color-dark: #005256;
+            --bg-color: #f4f6f8;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Inter', sans-serif; background: var(--bg-color); }
+        
+        .separator {
+            padding: 2rem; text-align: center; background: #111; color: #fff; font-weight: bold; font-size: 1.5rem; margin-top: 2rem;
+        }
+
+        /* Common Typography */
+        .test-name {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-weight: 700; font-size: clamp(2.5rem, 5vw, 4.5rem); line-height: 1.1; margin-bottom: 1rem;
+        }
+        .test-message { font-size: clamp(1rem, 2vw, 1.3rem); line-height: 1.6; max-width: 800px; margin-bottom: 2rem; }
+        
+        /* Common Values Base */
+        .test-values-wrap { display: flex; flex-direction: column; gap: 1rem; border-left: 4px solid var(--accent-color); padding-left: 1rem; }
+        .test-values-heading { font-size: 1.1rem; font-weight: 700; letter-spacing: 0.1em; text-transform: capitalize; }
+        .test-circles { display: flex; gap: 1rem; }
+        .test-circle { width: 110px; height: 110px; border-radius: 50%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.5rem; font-weight: 600; font-size: 0.9rem; }
+        .test-circle i { font-size: 1.5rem; color: var(--accent-color); }
+
+        /* ==========================================
+           OPTION 1: BRAND TINT OVERLAY
+           ========================================== */
+        .opt1-hero { position: relative; padding: 8rem 2rem; min-height: 600px; display: flex; align-items: center; overflow: hidden; }
+        .opt1-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0; }
+        .opt1-overlay { position: absolute; inset: 0; background: linear-gradient(to right, rgba(0, 82, 86, 0.95) 0%, rgba(0, 82, 86, 0.6) 50%, rgba(0, 82, 86, 0.1) 100%); z-index: 1; }
+        .opt1-content { position: relative; z-index: 2; color: white; max-width: 1200px; margin: 0 auto; width: 100%; }
+        .opt1-content .test-circle { background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2); color: white; }
+
+        /* ==========================================
+           OPTION 2: GLASSMORPHISM CARD
+           ========================================== */
+        .opt2-hero { position: relative; padding: 6rem 2rem; min-height: 600px; display: flex; align-items: center; overflow: hidden; }
+        .opt2-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0; filter: brightness(1.1); }
+        .opt2-content { position: relative; z-index: 2; max-width: 1200px; margin: 0 auto; width: 100%; }
+        .opt2-glass-card { background: rgba(34, 40, 49, 0.4); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255,255,255,0.2); border-radius: 24px; padding: 3rem; color: white; box-shadow: 0 8px 32px rgba(0,0,0,0.3); display: inline-block; }
+        .opt2-glass-card .test-circle { background: rgba(255,255,255,0.15); border: 1px solid rgba(255,255,255,0.3); color: white; }
+
+        /* ==========================================
+           OPTION 3: SPLIT SCREEN
+           ========================================== */
+        .opt3-hero { display: grid; grid-template-columns: 1fr 1fr; min-height: 600px; }
+        .opt3-left { background: var(--accent-color-dark); padding: 4rem; display: flex; flex-direction: column; justify-content: center; color: white; }
+        .opt3-right { position: relative; }
+        .opt3-right img { width: 100%; height: 100%; object-fit: cover; }
+        .opt3-left .test-circle { background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.3); color: white; }
+        .opt3-left .test-values-wrap { border-left-color: white; }
+        .opt3-left .test-circle i { color: white; }
+        @media (max-width: 768px) { .opt3-hero { grid-template-columns: 1fr; } .opt3-right { height: 300px; order: -1; } }
+
+        /* ==========================================
+           OPTION 4: LIGHT & AIRY
+           ========================================== */
+        .opt4-hero { position: relative; padding: 8rem 2rem; min-height: 600px; display: flex; align-items: center; overflow: hidden; }
+        .opt4-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0; }
+        .opt4-overlay { position: absolute; inset: 0; background: linear-gradient(to right, rgba(244, 246, 248, 1) 0%, rgba(244, 246, 248, 0.85) 50%, rgba(244, 246, 248, 0.2) 100%); z-index: 1; }
+        .opt4-content { position: relative; z-index: 2; color: var(--dark-color); max-width: 1200px; margin: 0 auto; width: 100%; }
+        .opt4-content .test-circle { background: white; box-shadow: 0 4px 12px rgba(0,0,0,0.08); color: var(--dark-color); border: none; }
+
+        /* ==========================================
+           OPTION 5: VIBRANT POP (Image Filters)
+           ========================================== */
+        .opt5-hero { position: relative; padding: 8rem 2rem; min-height: 600px; display: flex; align-items: center; overflow: hidden; }
+        .opt5-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0; filter: brightness(1.3) contrast(1.1) saturate(1.3); }
+        .opt5-overlay { position: absolute; inset: 0; background: linear-gradient(to right, rgba(0, 0, 0, 0.7) 0%, rgba(0, 0, 0, 0.3) 60%, transparent 100%); z-index: 1; }
+        .opt5-content { position: relative; z-index: 2; color: white; max-width: 1200px; margin: 0 auto; width: 100%; }
+        .opt5-content .test-circle { background: rgba(255,255,255,0.1); backdrop-filter: blur(8px); border: 1px solid rgba(255,255,255,0.4); color: white; }
+
+        /* ==========================================
+           OPTION 6: GEOMETRIC / MODERN (No image)
+           ========================================== */
+        .opt6-hero { position: relative; padding: 8rem 2rem; min-height: 600px; display: flex; align-items: center; overflow: hidden; background: #1a1e24; }
+        .opt6-shape-1 { position: absolute; top: -10%; right: -5%; width: 500px; height: 500px; border-radius: 50%; background: radial-gradient(circle, rgba(0,173,181,0.15) 0%, transparent 70%); z-index: 0; }
+        .opt6-shape-2 { position: absolute; bottom: -10%; left: 10%; width: 300px; height: 300px; border-radius: 50%; background: radial-gradient(circle, rgba(0,173,181,0.1) 0%, transparent 70%); z-index: 0; }
+        .opt6-content { position: relative; z-index: 2; color: white; max-width: 1000px; margin: 0 auto; width: 100%; text-align: center; display: flex; flex-direction: column; align-items: center; }
+        .opt6-content .test-values-wrap { border-left: none; padding-left: 0; align-items: center; }
+        .opt6-content .test-circles { justify-content: center; }
+        .opt6-content .test-circle { background: #222831; border: 2px solid var(--accent-color); color: white; box-shadow: 0 0 20px rgba(0,173,181,0.2); }
+        
+    </style>
+</head>
+<body>
+
+    <!-- ==========================================
+         OPTION 1: BRAND TINT OVERLAY
+         ========================================== -->
+    <div class="separator">OPTION 1: Brand Tint Overlay (Teal Gradient)</div>
+    <section class="opt1-hero">
+        <img src="img/home.webp" alt="Background" class="opt1-bg">
+        <div class="opt1-overlay"></div>
+        <div class="opt1-content">
+            <h1 class="test-name">Sameh Eltaybani</h1>
+            <p class="test-message">I integrate rigorous research, robust data analysis, and compassionate teaching for the best outcomes of patients, their families, staff, and healthcare settings.</p>
+            <div class="test-values-wrap">
+                <p class="test-values-heading">Value-Driven Excellence</p>
+                <div class="test-circles">
+                    <div class="test-circle"><i class="fa-solid fa-scale-balanced"></i>Integrity</div>
+                    <div class="test-circle"><i class="fa-solid fa-bullseye"></i>Impact</div>
+                    <div class="test-circle"><i class="fa-solid fa-lightbulb"></i>Inspiration</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         OPTION 2: GLASSMORPHISM CARD
+         ========================================== -->
+    <div class="separator">OPTION 2: Glassmorphism Card</div>
+    <section class="opt2-hero">
+        <img src="img/home.webp" alt="Background" class="opt2-bg">
+        <div class="opt2-content">
+            <div class="opt2-glass-card">
+                <h1 class="test-name">Sameh Eltaybani</h1>
+                <p class="test-message">I integrate rigorous research, robust data analysis, and compassionate teaching for the best outcomes of patients, their families, staff, and healthcare settings.</p>
+                <div class="test-values-wrap">
+                    <p class="test-values-heading">Value-Driven Excellence</p>
+                    <div class="test-circles">
+                        <div class="test-circle"><i class="fa-solid fa-scale-balanced"></i>Integrity</div>
+                        <div class="test-circle"><i class="fa-solid fa-bullseye"></i>Impact</div>
+                        <div class="test-circle"><i class="fa-solid fa-lightbulb"></i>Inspiration</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         OPTION 3: SPLIT SCREEN
+         ========================================== -->
+    <div class="separator">OPTION 3: Split Screen (Solid Color + Image)</div>
+    <section class="opt3-hero">
+        <div class="opt3-left">
+            <h1 class="test-name">Sameh Eltaybani</h1>
+            <p class="test-message">I integrate rigorous research, robust data analysis, and compassionate teaching for the best outcomes of patients, their families, staff, and healthcare settings.</p>
+            <div class="test-values-wrap">
+                <p class="test-values-heading">Value-Driven Excellence</p>
+                <div class="test-circles">
+                    <div class="test-circle"><i class="fa-solid fa-scale-balanced"></i>Integrity</div>
+                    <div class="test-circle"><i class="fa-solid fa-bullseye"></i>Impact</div>
+                    <div class="test-circle"><i class="fa-solid fa-lightbulb"></i>Inspiration</div>
+                </div>
+            </div>
+        </div>
+        <div class="opt3-right">
+            <img src="img/home.webp" alt="Background">
+        </div>
+    </section>
+
+    <!-- ==========================================
+         OPTION 4: LIGHT & AIRY
+         ========================================== -->
+    <div class="separator">OPTION 4: Light & Airy (White Overlay, Dark Text)</div>
+    <section class="opt4-hero">
+        <img src="img/home.webp" alt="Background" class="opt4-bg">
+        <div class="opt4-overlay"></div>
+        <div class="opt4-content">
+            <h1 class="test-name">Sameh Eltaybani</h1>
+            <p class="test-message">I integrate rigorous research, robust data analysis, and compassionate teaching for the best outcomes of patients, their families, staff, and healthcare settings.</p>
+            <div class="test-values-wrap">
+                <p class="test-values-heading">Value-Driven Excellence</p>
+                <div class="test-circles">
+                    <div class="test-circle"><i class="fa-solid fa-scale-balanced"></i>Integrity</div>
+                    <div class="test-circle"><i class="fa-solid fa-bullseye"></i>Impact</div>
+                    <div class="test-circle"><i class="fa-solid fa-lightbulb"></i>Inspiration</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         OPTION 5: VIBRANT POP (Image Filters)
+         ========================================== -->
+    <div class="separator">OPTION 5: Vibrant Pop (Brighter Image, Lighter Overlay)</div>
+    <section class="opt5-hero">
+        <img src="img/home.webp" alt="Background" class="opt5-bg">
+        <div class="opt5-overlay"></div>
+        <div class="opt5-content">
+            <h1 class="test-name">Sameh Eltaybani</h1>
+            <p class="test-message">I integrate rigorous research, robust data analysis, and compassionate teaching for the best outcomes of patients, their families, staff, and healthcare settings.</p>
+            <div class="test-values-wrap">
+                <p class="test-values-heading">Value-Driven Excellence</p>
+                <div class="test-circles">
+                    <div class="test-circle"><i class="fa-solid fa-scale-balanced"></i>Integrity</div>
+                    <div class="test-circle"><i class="fa-solid fa-bullseye"></i>Impact</div>
+                    <div class="test-circle"><i class="fa-solid fa-lightbulb"></i>Inspiration</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         OPTION 6: GEOMETRIC / MODERN
+         ========================================== -->
+    <div class="separator">OPTION 6: Geometric Modern (No Image, Abstract Shapes)</div>
+    <section class="opt6-hero">
+        <div class="opt6-shape-1"></div>
+        <div class="opt6-shape-2"></div>
+        <div class="opt6-content">
+            <h1 class="test-name">Sameh Eltaybani</h1>
+            <p class="test-message" style="margin-left: auto; margin-right: auto;">I integrate rigorous research, robust data analysis, and compassionate teaching for the best outcomes of patients, their families, staff, and healthcare settings.</p>
+            <div class="test-values-wrap">
+                <p class="test-values-heading">Value-Driven Excellence</p>
+                <div class="test-circles">
+                    <div class="test-circle"><i class="fa-solid fa-scale-balanced"></i>Integrity</div>
+                    <div class="test-circle"><i class="fa-solid fa-bullseye"></i>Impact</div>
+                    <div class="test-circle"><i class="fa-solid fa-lightbulb"></i>Inspiration</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
