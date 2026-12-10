@@ -545,6 +545,19 @@
     "image": "/my-website/img/pub-001.webp",
     "summary": "xxxxxxxxxx"
 },
+
+  {
+    "id": "pub-co-015",
+    "title": "Japanese Nursing at a Crossroads: Four Linked Reforms for Domestic Capacity and Global Voice",
+    "authorship": "Co-author",
+    "journal": "Japan Journal of Nursing Science",
+    "year": "2026",
+    "pubmedLink": "https://pubmed.ncbi.nlm.nih.gov/43122431/",
+    "journalLink": "http://doi.org/10.1111/jjns.70098",
+    "blogLink": "blog/blog-179.html",
+    "image": "/my-website/img/pub-co-015.webp",
+    "summary": "Aim: To examine Japan's nursing landscape through a structural lens and to propose a linked reform agenda that addresses both the country's domestic care capacity and the limited international visibility of Japanese nursing scholarship. Methods: This Viewpoints article synthesizes peer‐reviewed literature, professional association reports, and government policy documents on Japanese nursing, complemented by the authors' experience as nurse educators and practitioners in Japan. We focused on four structural conditions—workforce, educational pathways, utilization of advanced practice nurses, and international scholarly engagement—and examined how these conditions interact. Results: We argue that Japan's domestic nursing challenges and its limited international visibility are not two separate problems but a single, mutually reinforcing one. Four structural conditions—workforce instability, fragmented educational pathways, underutilization of advanced practice nurses, and limited international scholarly engagement—together constrain domestic care capacity and curtail Japan's contribution to global nursing knowledge. Workforce instability, for example, erodes the protected time nurses need for graduate study and writing. Conclusion: We propose four linked reform tracks—workforce retention, consolidated educational pathways, structurally anchored advanced practice roles, and funded international engagement—in which gains in any one enable progress in the others, so that domestic capacity and Japan's global voice advance together. The international nursing community also has a stake in this agenda: Japan's experience with super‐aged communities, integrated long‐term care, and disaster nursing holds insights that other aging societies will increasingly need. Keywords: advanced practice nursing, healthcare reform, nursing education, nursing in Japan, nursing research, nursing workforce"
+},
   
 {
     "id": "pub-co-014",
