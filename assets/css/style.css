@@ -7590,7 +7590,7 @@ BLOG Article (right side content)
   flex-direction: column;
   align-items: center;
   justify-content: flex-start;
-  padding: var(--space-lg) var(--space-sm) var(--space-xl); /* Extra bottom padding for the icon */
+  padding: var(--space-lg) var(--space-sm) var(--space-xl); 
   background: var(--white-color);
   border: var(--card-border);
   border-radius: var(--radius-md);
@@ -7611,7 +7611,7 @@ BLOG Article (right side content)
 /* ----- Logo Circle ----- */
 
 .scholarly-logo-wrapper {
-  width: 100px;       /* Increased from 80px to make it wider */
+  width: 110px;       /* Increased from 80px to make it wider */
   height: 64px;       /* Kept at 64px */
   border-radius: var(--radius-sm); 
   background: var(--bg-color);
