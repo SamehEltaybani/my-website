@@ -7611,15 +7611,15 @@ BLOG Article (right side content)
 /* ----- Logo Circle ----- */
 
 .scholarly-logo-wrapper {
-  width: 80px;
-  height: 64px;
-  border-radius: var(--radius-md);
+  width: 100px;       /* Increased from 80px to make it wider */
+  height: 64px;       /* Kept at 64px */
+  border-radius: var(--radius-sm); 
   background: var(--bg-color);
   display: flex;
   align-items: center;
   justify-content: center;
   margin-bottom: var(--space-md);
-  padding: 8px;
+  padding: 8px;       
 }
 
 .scholarly-logo-wrapper img {
@@ -7711,7 +7711,7 @@ BLOG Article (right side content)
   }
 
   .scholarly-logo-wrapper {
-    width: 60px;
+    width: 80px;
     height: 50px;
     padding: 6px;
     margin-bottom: var(--space-sm);
