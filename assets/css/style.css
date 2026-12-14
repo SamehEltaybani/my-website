@@ -1099,20 +1099,143 @@ section,
 
 
 
+/* =========================================================
+CALLOUTS
+========================================================= */
+
+/* ----- Callouts Base----- */
+
+.callout {
+    display: flex;
+    gap: var(--space-md);
+    padding: var(--space-lg);
+    border-radius: var(--radius-md);
+    margin-bottom: var(--space-md);
+    border-left: 4px solid;
+    position: relative;
+}
+
+.callout-icon {
+    flex-shrink: 0;
+    font-size: 1.4rem;
+    margin-top: 0.1rem;
+}
+
+.callout-content {
+    flex: 1;
+}
+
+.callout-content p {
+    margin: 0 0 var(--space-xs) 0;
+    font-size: 1rem;
+    line-height: 1.7;
+    opacity: 0.85;
+}
+
+.callout-content ul,
+.callout-content ol {
+    margin: var(--space-xs) 0 var(--space-xs) var(--space-md);
+}
+
+.callout-content ul li,
+.callout-content ol li {
+    font-size: 1rem;
+    opacity: 0.85;
+}
+
+.callout-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-xs);
+    padding: var(--space-xs) var(--space-lg);
+    border-radius: var(--radius-full);
+    border: none;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    margin-top: var(--space-sm);
+    text-decoration: none;
+    align-self: flex-end;
+}
+
+.callout-btn:hover {
+    transform: translateY(-2px);
+}
+
+.callout-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ----- Note Callout ----- */
+
+.callout-note {
+    background: var(--accent-color-very-light);
+    border-color: var(--accent-color);
+}
+
+.callout-note .callout-icon {
+    color: var(--accent-color);
+}
+
+.callout-note .callout-btn {
+    background: var(--accent-color);
+    color: var(--white-color);
+}
+
+.callout-note .callout-btn:hover {
+    background: var(--dark-color);
+    box-shadow: 0 4px 16px var(--accent-color-light);
+}
+
+/* ----- Warning Callout ----- */
+
+.callout-warning {
+    background: rgba(239, 68, 68, 0.04);
+    border-color: #ef4444;
+}
+
+.callout-warning .callout-icon {
+    color: #ef4444;
+}
+
+.callout-warning .callout-btn {
+    background: #ef4444;
+    color: var(--white-color);
+}
+
+.callout-warning .callout-btn:hover {
+    background: var(--dark-color);
+    box-shadow: 0 4px 16px rgba(239, 68, 68, 0.3);
+}
 
 
+@media (min-width: 769px) {
+  .callout {
+        flex-direction: column;
+        gap: var(--space-sm);
+    }
+   
+   .callout-icon {
+        font-size: 1.2rem;
+    }
+}
 
 
-
-
+@media (min-width: 400px) {
+      .callout {
+        padding: var(--space-md);
+    }
+ }
 
 
 
 /* =========================================================
 HOME PAGE
 ========================================================= */
-
-
 
 
 
@@ -6970,114 +7093,6 @@ BLOG Article (right side content)
     margin-bottom: var(--space-md);
 }
 
-/* ----- Callouts Base----- */
-
-.callout {
-    display: flex;
-    gap: var(--space-md);
-    padding: var(--space-lg);
-    border-radius: var(--radius-md);
-    margin-bottom: var(--space-md);
-    border-left: 4px solid;
-    position: relative;
-}
-
-.callout-icon {
-    flex-shrink: 0;
-    font-size: 1.4rem;
-    margin-top: 0.1rem;
-}
-
-.callout-content {
-    flex: 1;
-}
-
-.callout-content p {
-    margin: 0 0 var(--space-xs) 0;
-    font-size: 1rem;
-    line-height: 1.7;
-    opacity: 0.85;
-}
-
-.callout-content ul,
-.callout-content ol {
-    margin: var(--space-xs) 0 var(--space-xs) var(--space-md);
-}
-
-.callout-content ul li,
-.callout-content ol li {
-    font-size: 1rem;
-    opacity: 0.85;
-}
-
-.callout-btn {
-    display: inline-flex;
-    align-items: center;
-    gap: var(--space-xs);
-    padding: var(--space-xs) var(--space-lg);
-    border-radius: var(--radius-full);
-    border: none;
-    font-family: 'Inter', sans-serif;
-    font-size: 0.85rem;
-    font-weight: 500;
-    cursor: pointer;
-    transition: all var(--transition-fast);
-    margin-top: var(--space-sm);
-    text-decoration: none;
-    align-self: flex-end;
-}
-
-.callout-btn:hover {
-    transform: translateY(-2px);
-}
-
-.callout-content {
-    flex: 1;
-    display: flex;
-    flex-direction: column;
-}
-
-/* ----- Note Callout ----- */
-
-.callout-note {
-    background: var(--accent-color-very-light);
-    border-color: var(--accent-color);
-}
-
-.callout-note .callout-icon {
-    color: var(--accent-color);
-}
-
-.callout-note .callout-btn {
-    background: var(--accent-color);
-    color: var(--white-color);
-}
-
-.callout-note .callout-btn:hover {
-    background: var(--dark-color);
-    box-shadow: 0 4px 16px var(--accent-color-light);
-}
-
-/* ----- Warning Callout ----- */
-
-.callout-warning {
-    background: rgba(239, 68, 68, 0.04);
-    border-color: #ef4444;
-}
-
-.callout-warning .callout-icon {
-    color: #ef4444;
-}
-
-.callout-warning .callout-btn {
-    background: #ef4444;
-    color: var(--white-color);
-}
-
-.callout-warning .callout-btn:hover {
-    background: #dc2626;
-    box-shadow: 0 4px 16px rgba(239, 68, 68, 0.3);
-}
 
 /* ----- Bottom Navigation ----- */
 
@@ -7203,15 +7218,7 @@ BLOG Article (right side content)
         grid-template-columns: 1fr;
     }
    
-    .callout {
-        flex-direction: column;
-        gap: var(--space-sm);
-    }
-   
-   .callout-icon {
-        font-size: 1.2rem;
-    }
-   
+     
     .action-tooltip {
         max-width: 95%;
         padding: var(--space-md);
@@ -7268,10 +7275,7 @@ BLOG Article (right side content)
    .recommended-grid {
         grid-template-columns: 1fr;
     }
-    
-   .callout {
-        padding: var(--space-md);
-    }
+
 }
 
 
