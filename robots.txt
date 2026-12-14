@@ -11,31 +11,49 @@
 # Current setting:
 #   - Allow: Everything (all pages are crawlable)
 #   - Sitemap: Points to your sitemap.xml
-#
-# How to block a page in the future:
-#   - To block a single page, add a line like this:
-#     Disallow: /research.html
-#
-#   - To block an entire folder, add:
-#     Disallow: /folder-name/
-#
-#   - To block multiple pages, list them separately:
-#     Disallow: /research.html
-#     Disallow: /publications.html
-#
-#   - To block all pages (not recommended), use:
-#     Disallow: /
-#
-#   - Remember: Changes take effect after you commit and push
-#     to GitHub, and search engines may take a few days to
-#     re-crawl your site.
 
 
-#    I am now disallowing everything (the same as the old website) to limit visits. 
+
+#    I am now disallowing everything to limit visits. 
 #    Once I finish, I should replace the disallow code with the following (after deleting # at teh begining): 
 
-#    User-agent: *
-#    Allow: /
+
+
+# Allow all standard search engines and future AI bots by default
+#   User-agent: *
+#   Allow: /
+
+# Specific allowances for major AI Crawlers
+#   User-agent: GPTBot
+#   Allow: /
+
+#   User-agent: ChatGPT-User
+#   Allow: /
+
+#   User-agent: ClaudeBot
+#   Allow: /
+
+#   User-agent: PerplexityBot
+#   Allow: /
+
+#   User-agent: Google-Extended
+#   Allow: /
+
+#   User-agent: Applebot-Extended
+#   Allow: /
+
+#   User-agent: CCBot
+#   Allow: /
+
+#   User-agent: Bytespider
+#   Allow: /
+
+#   User-agent: FacebookBot
+#   Allow: /
+
+#   User-agent: Amazonbot
+#   Allow: /
+
 
 #    Sitemap: https://sameheltaybani.github.io/my-website/sitemap.xml
 
