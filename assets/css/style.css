@@ -2399,7 +2399,7 @@ HOME PAGE
   font-weight: 700;
   color: var(--dark-color);
   line-height: 1.4;
-  margin-bottom: var(--space-xs);
+  margin-bottom: var(--space-md);
   display: -webkit-box;
   -webkit-line-clamp: 3;
   -webkit-box-orient: vertical;
@@ -2510,7 +2510,6 @@ HOME PAGE
   background: var(--accent-color-dark);
 }
 
-/* UPDATED: Removed margin-top */
 .home-pub-dots {
   display: flex;
   justify-content: center;
@@ -2530,8 +2529,6 @@ HOME PAGE
   background: var(--accent-color);
   transform: scale(1.3);
 }
-
-/* ==== Responsive ======= */
 
 @media (max-width: 1100px) {
   .home-pub-card {
@@ -2584,7 +2581,6 @@ HOME PAGE
   margin-top: var(--space-lg);
 }
 
-/* Added position: relative so buttons stay inside the content area */
 .home-blog-carousel-wrapper .container {
   position: relative;
 }
@@ -2684,7 +2680,7 @@ HOME PAGE
   font-weight: 700;
   color: var(--dark-color);
   line-height: 1.4;
-  margin-bottom: var(--space-xs);
+  margin-bottom: var(--space-md);
   display: -webkit-box;
   -webkit-line-clamp: 3;
   -webkit-box-orient: vertical;
