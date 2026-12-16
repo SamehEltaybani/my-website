@@ -1,0 +1,44 @@
+<!-- ============================================
+
+     LLMS.TXT — AI / LLM WEBSITE SUMMARY
+     This file helps Large Language Models (ChatGPT, Claude, Perplexity, etc.) understand what the website contains without parsing HTML.
+     Do NOT list 404.html or temporary URLs here. 
+     
+     ============================================ -->
+
+# Dr. Sameh Eltaybani
+
+> Healthcare researcher, educator, and data analyst with a PhD in Health Science and Nursing. My work focuses on gerontology, critical care, and research integrity, combining rigorous research, robust data analysis, and compassionate teaching for the best outcomes of patients, their families, staff, and healthcare settings.
+
+Dr. Sameh Eltaybani integrates research, data analysis, and education to bridge complex medical data and actionable clinical insights. This website is an independent personal portfolio containing his research, teaching, data analysis work, publications, and professional insights.
+
+## Core Values & Approach
+- **Integrity**: Honesty, transparency, intellectual responsibility, and respect for evidence, people, and professional standards.
+- **Impact**: Translating knowledge and analysis into meaningful improvements in clinical practice and healthcare outcomes.
+- **Inspiration**: Encouraging curiosity, confidence, and constructive action through learning and collaboration.
+- **Professional Pillars**: Rigorous research, robust data analysis, and compassionate teaching.
+
+## Main Pages
+- [Home](https://sameheltaybani.github.io/my-website/index.html): Overview of profile, milestones, commitments, core areas of work, selected publications, blog highlights, and navigation.
+- [Research Portfolio](https://sameheltaybani.github.io/my-website/research.html): Healthcare research projects, methodological approaches, and commitment to research integrity.
+- [Teaching Portfolio](https://sameheltaybani.github.io/my-website/teaching.html): Courses, curriculum development, mentorship, and learner-centered teaching practice.
+- [Data Analysis Portfolio](https://sameheltaybani.github.io/my-website/data-analysis.html): Biostatistics, epidemiology, data visualization, reproducible research, and actionable analytics.
+- [Publications](https://sameheltaybani.github.io/my-website/publications.html): Peer-reviewed publications, editorial contributions, and links to PubMed and journal sites.
+- [Blog Articles & Insights](https://sameheltaybani.github.io/my-website/blog.html): Articles and reflections on healthcare academia, data analysis, clinical practice, and research integrity.
+- [Contact](https://sameheltaybani.github.io/my-website/contact.html): Contact form and details for collaborations, speaking engagements, feedback, or requesting a full CV.
+- [Newsletter](https://sameheltaybani.github.io/my-website/newsletter.html): Subscription and unsubscription options for updates on new publications and articles.
+- [Legal, Disclaimer, and Privacy](https://sameheltaybani.github.io/my-website/legal.html): Terms of use, professional disclaimers, independence statement, and privacy policy.
+
+## Key Facts & Milestones
+- **Current Role**: Project Manager, National Cancer Center Hospital, Japan (Oct 2025 – Present).
+- **Academic Roles**: Senior Lecturer (2023–2025), Assistant Professor (2021–2023), Postdoctoral Research Fellow (2020–2021), The University of Tokyo.
+- **Education**: PhD in Health Science and Nursing, The University of Tokyo (2017–2020, valedictorian); MSN and BSN, Alexandria University, Egypt.
+- **Editorial Work**: Statistical Reviewer, Editorial Board Member, and Associate Editor for international journals (Wiley, Elsevier, Nature).
+- **Selected Metrics**: 15+ years of experience; 50+ international publications; 100+ analyzed datasets; 2,000+ learners and trainees; 1,000+ editorial and peer reviews; 250+ research collaborators; 50+ invited speeches and workshops.
+- **Full CV**: Available upon request via the [Contact page](https://sameheltaybani.github.io/my-website/contact.html).
+
+## Scholarly Profiles
+External academic profiles: Google Scholar, ResearchGate, ORCID, Web of Science, Scopus, PubMed, and ResearchMap (linked from the Research portfolio page).
+
+## Disclaimer
+This website is an independent personal portfolio. Views expressed are solely those of Dr. Sameh Eltaybani and do not imply endorsement, sponsorship, or official representation by any academic institution, hospital, publisher, or organization.
