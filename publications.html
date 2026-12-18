@@ -28,23 +28,34 @@
     
 
     <script type="application/ld+json">
-        {
-          "@context": "https://schema.org",
-          "@type": "CollectionPage",
-          "name": "List of Publications",
-          "description": "Full list of publications by Dr. Sameh Eltaybani.",
-          "url": "https://sameheltaybani.github.io/my-website/publications.html",
-          "isPartOf": {
-            "@type": "WebSite",
-            "name": "Dr. Sameh Eltaybani - Academic Website",
-            "url": "https://sameheltaybani.github.io/my-website/"
-          },
-          "about": {
-            "@type": "Thing",
-            "name": "Scholarly Publications"
+          {
+            "@context": "https://schema.org",
+            "@type": "CollectionPage",
+            "@id": "https://sameheltaybani.github.io/my-website/publications.html#webpage",
+            "name": "List of Publications",
+            "description": "Full list of peer-reviewed publications and editorial contributions by Dr. Sameh Eltaybani.",
+            "url": "https://sameheltaybani.github.io/my-website/publications.html",
+            "isPartOf": {
+              "@type": "WebSite",
+              "@id": "https://sameheltaybani.github.io/my-website/#website",
+              "name": "Dr. Sameh Eltaybani - Academic Website",
+              "url": "https://sameheltaybani.github.io/my-website/"
+            },
+            "about": [
+              {
+                "@id": "https://sameheltaybani.github.io/my-website/#person"
+              },
+              {
+                "@type": "Thing",
+                "name": "Scholarly Publications"
+              }
+            ],
+            "author": {
+              "@id": "https://sameheltaybani.github.io/my-website/#person"
+            },
+            "inLanguage": "en"
           }
-        }
-    </script>
+     </script>
 
     <link rel="icon" type="image/x-icon" href="/my-website/img/favicon.ico">
 
