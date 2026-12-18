@@ -26,23 +26,34 @@
         <link rel="preload" href="/my-website/assets/js/navbar.js" as="script">
         <link rel="preload" href="/my-website/assets/js/utils.js" as="script">
 
-        <script type="application/ld+json">
-            {
-              "@context": "https://schema.org",
-              "@type": "CollectionPage",
-              "name": "Research Portfolio",
-              "description": "Explore the research portfolio of Dr. Sameh Eltaybani, including projects, studies, and academic contributions.",
-              "url": "https://sameheltaybani.github.io/my-website/research.html",
-              "isPartOf": {
-                "@type": "WebSite",
-                "name": "Dr. Sameh Eltaybani - Academic Website",
-                "url": "https://sameheltaybani.github.io/my-website/"
+       <script type="application/ld+json">
+          {
+            "@context": "https://schema.org",
+            "@type": "CollectionPage",
+            "@id": "https://sameheltaybani.github.io/my-website/research.html#webpage",
+            "name": "Research Portfolio",
+            "description": "Explore the research portfolio of Dr. Sameh Eltaybani, including projects, studies, methodological approaches, and academic contributions.",
+            "url": "https://sameheltaybani.github.io/my-website/research.html",
+            "isPartOf": {
+              "@type": "WebSite",
+              "@id": "https://sameheltaybani.github.io/my-website/#website",
+              "name": "Dr. Sameh Eltaybani - Academic Website",
+              "url": "https://sameheltaybani.github.io/my-website/"
+            },
+            "about": [
+              {
+                "@id": "https://sameheltaybani.github.io/my-website/#person"
               },
-              "about": {
+              {
                 "@type": "Thing",
                 "name": "Healthcare Research"
               }
-            }
+            ],
+            "author": {
+              "@id": "https://sameheltaybani.github.io/my-website/#person"
+            },
+            "inLanguage": "en"
+          }
         </script>
 
     <link rel="icon" type="image/x-icon" href="/my-website//favicon.ico">
