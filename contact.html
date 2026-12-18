@@ -19,19 +19,29 @@
         <link rel="preload" href="/my-website/assets/js/utils.js" as="script">
     
 
-    <script type="application/ld+json">
+   <script type="application/ld+json">
         {
           "@context": "https://schema.org",
           "@type": "ContactPage",
+          "@id": "https://sameheltaybani.github.io/my-website/contact.html#webpage",
           "name": "Contact Dr. Sameh Eltaybani",
           "description": "Get in touch with Dr. Sameh Eltaybani for research collaborations, teaching opportunities, or data analysis projects.",
           "url": "https://sameheltaybani.github.io/my-website/contact.html",
+          "isPartOf": {
+            "@type": "WebSite",
+            "@id": "https://sameheltaybani.github.io/my-website/#website",
+            "name": "Dr. Sameh Eltaybani - Academic Website",
+            "url": "https://sameheltaybani.github.io/my-website/"
+          },
           "mainEntity": {
-            "@type": "Person",
-            "name": "Dr. Sameh Eltaybani"            
-          }
+            "@id": "https://sameheltaybani.github.io/my-website/#person"
+          },
+          "about": {
+            "@id": "https://sameheltaybani.github.io/my-website/#person"
+          },
+          "inLanguage": "en"
         }
-    </script>
+</script>
 
     <link rel="icon" type="image/x-icon" href="/my-website/img/favicon.ico">
 
