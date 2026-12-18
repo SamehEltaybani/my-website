@@ -18,25 +18,36 @@
         <link rel="preload" href="/my-website/assets/js/utils.js" as="script">
     
 
-    <script type="application/ld+json">
+   <script type="application/ld+json">
         {
           "@context": "https://schema.org",
           "@type": "WebPage",
+          "@id": "https://sameheltaybani.github.io/my-website/legal.html#webpage",
           "name": "Legal, Disclaimer & Privacy Policy",
           "description": "Legal information, professional disclaimer, and privacy policy for Dr. Sameh Eltaybani's website.",
           "url": "https://sameheltaybani.github.io/my-website/legal.html",
           "isPartOf": {
             "@type": "WebSite",
+            "@id": "https://sameheltaybani.github.io/my-website/#website",
             "name": "Dr. Sameh Eltaybani - Academic Website",
             "url": "https://sameheltaybani.github.io/my-website/"
           },
-          "about": {
-            "@type": "Thing",
-            "name": "Legal Information"
-          }
+          "about": [
+            {
+              "@id": "https://sameheltaybani.github.io/my-website/#person"
+            },
+            {
+              "@type": "Thing",
+              "name": "Legal Information and Privacy Policy"
+            }
+          ],
+          "author": {
+            "@id": "https://sameheltaybani.github.io/my-website/#person"
+          },
+          "inLanguage": "en"
         }
-    </script>
-
+</script>
+    
     <link rel="icon" type="image/x-icon" href="/my-website/img/favicon.ico">
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
