@@ -6821,6 +6821,7 @@ BLOG Article (right side content)
     flex-wrap: wrap;
     gap: var(--space-sm) var(--space-md);
     margin-bottom: var(--space-sm);
+   margin-top: var(--space-md);
 }
 
 .blog-article-meta .meta-item {
