@@ -13,7 +13,7 @@
   {
     "id": "26-01",
     "title": "New to this website? A first-time visitor’s guide to finding the content you need",
-    "shortTitle": "",
+    "shortTitle": "Making the most of this site in just a few minutes",
     "date": "2026-01-01",
     "categories": ["This website", "User guide"],
     "blogfile": "blog/26-01.html",
@@ -79,7 +79,7 @@
   {
     "id": "26-07",
     "title": "Corrective and preventive action (CAPA) in clinical research",
-    "shortTitle": "",
+    "shortTitle": "How root-cause thinking prevents repeat errors across research and operations",
     "date": "2026-07-01",
     "categories": ["Clinical research", "Research excellence", "Data governance", "Risk management"],
     "blogfile": "blog/26-07.html",
@@ -100,8 +100,8 @@
   },
   {
     "id": "26-09",
-    "title": "Customer harassment in healthcare",
-    "shortTitle": "",
+    "title": "Customer harassment in healthcare: Understanding, preventing, and responding to a workplace challenge",
+    "shortTitle": "Drawing the line between understandable patient distress and unacceptable abuse",
     "date": "2026-09-01",
     "categories": ["Workplace", "Healthcare workforce"],
     "blogfile": "blog/26-09.html",
@@ -134,7 +134,7 @@
   {
     "id": "26-12",
     "title": "Feedback that actually improves clinical performance",
-    "shortTitle": "",
+    "shortTitle": "Plain-language strategies for effective feedback in daily practice",
     "date": "2026-12-01",
     "categories": ["Professional development", "Teaching excellence", "Clinical practice"],
     "blogfile": "blog/26-12.html",
