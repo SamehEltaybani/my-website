@@ -9007,7 +9007,6 @@ BLOG Article (right side content)
     text-align: right;
     margin-top: var(--space-xs);
     margin-bottom: var(--space-lg);
-    border-bottom: 4px solid rgba(0, 173, 181, 0.4);   /* ← accent color at 40% */;
 }
 
 
