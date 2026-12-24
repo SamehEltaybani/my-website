@@ -974,11 +974,6 @@ section,
   line-height: inherit;
 }
 
-.secondary-bullet-list li::before,
-.secondary-numbered-list li::before {
-  color: var(--dark-color);
-}
-
 .primary-bullet-list a,
 .secondary-bullet-list a,
 .primary-numbered-list a,
