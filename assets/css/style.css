@@ -9137,7 +9137,8 @@ BLOG Article (right side content)
   column-gap: var(--space-lg);
   row-gap: var(--space-sm);
   align-items: center;
-  margin: var(--space-lg) 0;
+  margin-top: var(--space-lg);
+  margin-bottom: var(--space-xl);
   padding: var(--space-md) var(--space-lg);
   border: var(--card-border);
   border-left: 4px solid var(--accent-color);
