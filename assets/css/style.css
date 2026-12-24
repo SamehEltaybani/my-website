@@ -1182,6 +1182,7 @@ CALLOUTS
     margin-top: var(--space-sm);
     text-decoration: none;
     align-self: flex-end;
+    text-decoration: none;
 }
 
 .callout-btn:hover {
@@ -1207,6 +1208,8 @@ CALLOUTS
 .callout-note .callout-btn:hover {
     background: var(--dark-color);
     box-shadow: 0 4px 16px var(--accent-color-light);
+   color: var(--white-color);
+   text-decoration: none;
 }
 
 /* ----- Warning Callout ----- */
@@ -1228,6 +1231,8 @@ CALLOUTS
 .callout-warning .callout-btn:hover {
     background: var(--dark-color);
     box-shadow: 0 4px 16px rgba(239, 68, 68, 0.3);
+   color: var(--white-color);
+   text-decoration: none;
 }
 
 /* ----- Responsive ----- */
