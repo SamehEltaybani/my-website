@@ -9131,13 +9131,13 @@ BLOG Article (right side content)
 
 /* ===== DOC CARD (to be placed on the top after callouts, ets.) ===== */
 
-/* ===== DOC CARD (COMPACT) ===== */
+//* ===== DOC CARD (COMPACT) ===== */
 .doc-card {
   display: grid;
-  grid-template-columns: minmax(125px, 25%) minmax(0, 1fr);
+  grid-template-columns: clamp(125px, 18%, 165px) minmax(0, 1fr);
   column-gap: var(--space-md);
   row-gap: var(--space-sm);
-  align-items: start;
+  align-items: center;
   margin: var(--space-lg) 0;
   padding: var(--space-md) var(--space-lg);
   border: var(--card-border);
@@ -9276,7 +9276,7 @@ BLOG Article (right side content)
   align-items: center;
   flex-wrap: wrap;
   gap: var(--space-sm);
-  margin-top: 0.35rem;
+  margin-top: var(--space-md);
 }
 
 .doc-card .primary-button {
@@ -9308,6 +9308,7 @@ BLOG Article (right side content)
 @media (max-width: 700px) {
   .doc-card {
     grid-template-columns: minmax(84px, 25%) minmax(0, 1fr);
+    align-items: start;
     column-gap: 0.75rem;
     row-gap: 0.45rem;
     margin: var(--space-md) 0;
@@ -9329,6 +9330,10 @@ BLOG Article (right side content)
 
   .doc-card-journal {
     font-size: 0.8rem;
+  }
+
+  .doc-card-actions {
+    margin-top: 0.35rem;
   }
 
   .doc-card .primary-button {
