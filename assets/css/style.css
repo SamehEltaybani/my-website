@@ -933,19 +933,18 @@ section,
 .secondary-bullet-list li,
 .primary-numbered-list li,
 .secondary-numbered-list li {
-  display: flex;
-  align-items: flex-start;
-  gap: var(--space-sm);
+  position: relative;
+  padding-left: 1.5rem;
   margin: 0;
-  padding: 0;
   color: var(--dark-color);
   opacity: 0.8;
 }
 
 .primary-bullet-list li::before,
 .secondary-bullet-list li::before {
-  flex: 0 0 auto;
-  margin-top: 0.35em;
+  position: absolute;
+  left: 0;
+  top: 0.45em;
   color: var(--accent-color);
   content: "\f0da";
   font-family: "Font Awesome 6 Free";
@@ -966,7 +965,9 @@ section,
 
 .primary-numbered-list li::before,
 .secondary-numbered-list li::before {
-  flex: 0 0 auto;
+  position: absolute;
+  left: 0;
+  top: 0;
   color: var(--accent-color);
   content: counter(primary-list-item) ".";
   font-weight: 700;
