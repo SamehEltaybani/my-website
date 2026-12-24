@@ -1103,10 +1103,12 @@ section,
 CALLOUTS
 ========================================================= */
 
-/* ----- Callouts Base----- */
+/* ----- Callouts Base ----- */
 
 .callout {
     display: flex;
+    flex-direction: row;
+    align-items: flex-start;
     gap: var(--space-md);
     padding: var(--space-lg);
     border-radius: var(--radius-md);
@@ -1123,13 +1125,30 @@ CALLOUTS
 
 .callout-content {
     flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
 }
 
 .callout-content p {
     margin: 0 0 var(--space-xs) 0;
     font-size: 1rem;
     line-height: 1.7;
-    opacity: 0.85;
+    color: var(--dark-color);
+}
+
+.callout-content a {
+    color: inherit;
+    font-weight: inherit;
+    text-decoration: underline;
+    text-decoration-thickness: 1.5px;
+    text-underline-offset: 3px;
+}
+
+.callout-content a:hover,
+.callout-content a:focus-visible {
+    color: var(--dark-color);
+    text-decoration-thickness: 2.5px;
 }
 
 .callout-content ul,
@@ -1140,7 +1159,7 @@ CALLOUTS
 .callout-content ul li,
 .callout-content ol li {
     font-size: 1rem;
-    opacity: 0.85;
+    color: var(--dark-color);
 }
 
 .callout-btn {
@@ -1162,12 +1181,6 @@ CALLOUTS
 
 .callout-btn:hover {
     transform: translateY(-2px);
-}
-
-.callout-content {
-    flex: 1;
-    display: flex;
-    flex-direction: column;
 }
 
 /* ----- Note Callout ----- */
@@ -1212,24 +1225,19 @@ CALLOUTS
     box-shadow: 0 4px 16px rgba(239, 68, 68, 0.3);
 }
 
+/* ----- Responsive ----- */
 
-@media (min-width: 769px) {
-  .callout {
-        flex-direction: column;
-        gap: var(--space-sm);
-    }
-   
-   .callout-icon {
-        font-size: 1.2rem;
+@media (max-width: 400px) {
+    .callout {
+        padding: var(--space-md);
     }
 }
 
-
-@media (min-width: 400px) {
-      .callout {
-        padding: var(--space-md);
+@media (min-width: 769px) {
+    .callout-icon {
+        font-size: 1.2rem;
     }
- }
+}
 
 
 
