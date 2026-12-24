@@ -1181,15 +1181,21 @@ CALLOUTS
     margin-top: var(--space-sm);
     text-decoration: none;
     align-self: flex-end;
-    transition: background var(--transition-fast), 
-                color var(--transition-fast), 
-                box-shadow var(--transition-fast), 
+    transition: background-color var(--transition-fast),
+                color var(--transition-fast),
+                box-shadow var(--transition-fast),
                 transform var(--transition-fast);
 }
 
 .callout-btn:hover {
     transform: translateY(-2px);
 }
+
+.callout-content a.callout-btn,
+.callout-content a.callout-btn * {
+    text-decoration: none;
+    text-decoration-thickness: 0;
+} 
 
 .callout-content a.callout-btn:hover, 
 .callout-content a.callout-btn:focus-visible {
@@ -1216,7 +1222,7 @@ CALLOUTS
 }
 
 .callout-note .callout-btn:hover {
-    background: var(--dark-color);
+    background-color: var(--dark-color);
     box-shadow: 0 4px 16px var(--accent-color-light);
     color: var(--white-color);
     text-decoration: none;
@@ -1234,7 +1240,7 @@ CALLOUTS
 }
 
 .callout-warning .callout-btn {
-    background: #ef4444;
+    background-color: #ef4444;
     color: var(--white-color);
 }
 
