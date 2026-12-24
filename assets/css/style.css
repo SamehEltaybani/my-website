@@ -1178,16 +1178,26 @@ CALLOUTS
     font-size: 0.85rem;
     font-weight: 500;
     cursor: pointer;
-    transition: all var(--transition-fast);
     margin-top: var(--space-sm);
     text-decoration: none;
     align-self: flex-end;
-    text-decoration: none;
+    transition: background var(--transition-fast), 
+                color var(--transition-fast), 
+                box-shadow var(--transition-fast), 
+                transform var(--transition-fast);
 }
 
 .callout-btn:hover {
     transform: translateY(-2px);
 }
+
+.callout-content a.callout-btn:hover, 
+.callout-content a.callout-btn:focus-visible {
+      color: var(--white-color);
+      text-decoration: none;
+   
+   }
+   
 
 /* ----- Note Callout ----- */
 
@@ -1208,8 +1218,8 @@ CALLOUTS
 .callout-note .callout-btn:hover {
     background: var(--dark-color);
     box-shadow: 0 4px 16px var(--accent-color-light);
-   color: var(--white-color);
-   text-decoration: none;
+    color: var(--white-color);
+    text-decoration: none;
 }
 
 /* ----- Warning Callout ----- */
@@ -1231,8 +1241,8 @@ CALLOUTS
 .callout-warning .callout-btn:hover {
     background: var(--dark-color);
     box-shadow: 0 4px 16px rgba(239, 68, 68, 0.3);
-   color: var(--white-color);
-   text-decoration: none;
+    color: var(--white-color);
+    text-decoration: none;
 }
 
 /* ----- Responsive ----- */
