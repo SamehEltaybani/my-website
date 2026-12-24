@@ -1135,20 +1135,25 @@ CALLOUTS
     font-size: 1rem;
     line-height: 1.7;
     color: var(--dark-color);
+    opacity: 0.85;
 }
 
 .callout-content a {
     color: inherit;
     font-weight: inherit;
     text-decoration: underline;
-    text-decoration-thickness: 1.5px;
-    text-underline-offset: 3px;
+     text-decoration-thickness: 1px;
+     text-underline-offset: 0.15em;
+     transition:
+        color var(--transition-fast),
+        text-decoration-thickness var(--transition-fast);
 }
 
 .callout-content a:hover,
 .callout-content a:focus-visible {
     color: var(--dark-color);
-    text-decoration-thickness: 2.5px;
+    opacity: 1.0;
+    text-decoration-thickness: 4px;
 }
 
 .callout-content ul,
