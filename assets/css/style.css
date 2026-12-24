@@ -9131,11 +9131,10 @@ BLOG Article (right side content)
 
 /* ===== DOC CARD (to be placed on the top after callouts, ets.) ===== */
 
-/* ===== DOC CARD (COMPACT) ===== */
 .doc-card {
   display: grid;
   grid-template-columns: 155px minmax(0, 1fr);
-  column-gap: var(--space-md);
+  column-gap: var(--space-lg);
   row-gap: var(--space-sm);
   align-items: center;
   margin: var(--space-lg) 0;
