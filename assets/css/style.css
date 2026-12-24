@@ -1171,7 +1171,7 @@ CALLOUTS
 .callout-btn {
     display: inline-flex;
     align-items: center;
-    gap: var(--space-xs);
+    gap: var(--space-sm);
     padding: var(--space-xs) var(--space-lg);
     border-radius: var(--radius-full);
     border: none;
@@ -1183,10 +1183,6 @@ CALLOUTS
     text-decoration: none;
     align-self: flex-end;
     transition: all var(--transition-fast);
-}
-
-.callout-btn:hover {
-   text-decoration: none;
 }
 
 
@@ -1229,7 +1225,6 @@ CALLOUTS
 .callout-note .callout-btn:hover {
     background: var(--dark-color);
     box-shadow: 0 6px 20px var(--accent-color-light);
-    color: var(--white-color);
     }
 
 /* ----- Warning Callout ----- */
@@ -1251,7 +1246,6 @@ CALLOUTS
 .callout-warning .callout-btn:hover {
     background: var(--dark-color);
     box-shadow: 0 6px 20px rgba(239, 68, 68, 0.3);
-    color: var(--white-color);
  }
 
 /* ----- Responsive ----- */
@@ -2982,7 +2976,7 @@ HOME PAGE
 
 .connect-section {
   padding: var(--space-xxl) 0;
-  background-color: var(--accent-color-very-light); /* Adds the full-width background */
+  background-color: var(--accent-color-very-light); 
   width: 100%;
 }
 
