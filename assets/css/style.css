@@ -9131,10 +9131,10 @@ BLOG Article (right side content)
 
 /* ===== DOC CARD (to be placed on the top after callouts, ets.) ===== */
 
-//* ===== DOC CARD (COMPACT) ===== */
+/* ===== DOC CARD (COMPACT) ===== */
 .doc-card {
   display: grid;
-  grid-template-columns: clamp(125px, 18%, 165px) minmax(0, 1fr);
+  grid-template-columns: 155px minmax(0, 1fr);
   column-gap: var(--space-md);
   row-gap: var(--space-sm);
   align-items: center;
@@ -9342,8 +9342,6 @@ BLOG Article (right side content)
     gap: 0.55rem;
   }
 }
-
-
 
 
 
