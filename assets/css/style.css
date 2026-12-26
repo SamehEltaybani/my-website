@@ -9338,7 +9338,8 @@ BLOG Article (right side content)
     align-items: start;
     column-gap: 0.75rem;
     row-gap: 0.45rem;
-    margin: var(--space-md) 0;
+     margin-top: var(--space-md);
+     margin-bottom: var(--space-lg);
     padding: 0.85rem;
   }
 
