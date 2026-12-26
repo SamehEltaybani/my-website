@@ -85,6 +85,8 @@ LAST REVIEWED: [14 October 2026]
                 You can return to the homepage, search our website, or explore one of the sections below.
             </p>
 
+            
+        <!-- ===== Return to Home ===== -->
 
             
             <a href="/my-website/index.html" class="error-btn">
@@ -94,23 +96,11 @@ LAST REVIEWED: [14 October 2026]
         </section>
 
 
-        <!-- ===== search the website ===== -->  
-        
-        <div class="within-page-search-box-wrapper">
-    <div class="within-page-search-box" role="button" tabindex="0" aria-label="Open search">
-        <i class="fa-solid fa-magnifying-glass"></i>
-        <span>Search the site...</span>
-    </div>
-</div>
-
-         <!-- ===== ########### ===== -->
-
-        
         <!-- ===== EXPLORE THE SITE ===== -->
         
 
         <div class="explore-grid">
-    <a href="research.html" class="explore-card">
+    <a href="/my-website/research.html" class="explore-card">
         <div class="explore-card-top">
             <div class="explore-icon"><i class="fa-solid fa-brain"></i></div>
             <span class="explore-title">Research Portfolio</span>
@@ -119,7 +109,7 @@ LAST REVIEWED: [14 October 2026]
         <p class="explore-desc">Explore my research journey, projects, and methodological approaches and how integrity is maintained in each single step of my work.</p>
     </a>
     
-    <a href="teaching.html" class="explore-card">
+    <a href="/my-website/teaching.html" class="explore-card">
         <div class="explore-card-top">
             <div class="explore-icon"><i class="fa-solid fa-chalkboard-user"></i></div>
             <span class="explore-title">Teaching Portfolio</span>
@@ -128,7 +118,7 @@ LAST REVIEWED: [14 October 2026]
         <p class="explore-desc">Explore my teaching career including courses, mentorship, and training and how learner-based approach is implemented in each activity.</p>
     </a>
     
-    <a href="data-analysis.html" class="explore-card">
+    <a href="/my-website/data-analysis.html" class="explore-card">
         <div class="explore-card-top">
             <div class="explore-icon"><i class="fa-solid fa-chart-column"></i></div>
             <span class="explore-title">Data Analysis Portfolio</span>
@@ -137,7 +127,7 @@ LAST REVIEWED: [14 October 2026]
         <p class="explore-desc">Explore my holistic approach toward data analysis and how soft and technical skills are integrated in each data analysis, visualization, and reporting.</p>
     </a>
     
-    <a href="publications.html" class="explore-card">
+    <a href="/my-website/publications.html" class="explore-card">
         <div class="explore-card-top">
             <div class="explore-icon"><i class="fa-solid fa-file-lines"></i></div>
             <span class="explore-title">List of Publications</span>
@@ -146,7 +136,7 @@ LAST REVIEWED: [14 October 2026]
         <p class="explore-desc">Browse my publications and editorial contributions with direct links to PubMed and journal sites, along with my insights around each publication.</p>
     </a>
     
-    <a href="blog.html" class="explore-card">
+    <a href="/my-website/blog.html" class="explore-card">
         <div class="explore-card-top">
             <div class="explore-icon"><i class="fa-solid fa-pen-to-square"></i></div>
             <span class="explore-title">Blog Articles & Insights</span>
@@ -155,7 +145,7 @@ LAST REVIEWED: [14 October 2026]
         <p class="explore-desc">Explore a wide range of articles on the healthcare ecosystem including but not limited to academia, data, and clinical practice, along with my personal reflections.</p>
     </a>
     
-    <a href="contact.html" class="explore-card">
+    <a href="/my-website/contact.html" class="explore-card">
         <div class="explore-card-top">
             <div class="explore-icon"><i class="fa-solid fa-envelope"></i></div>
             <span class="explore-title">Contact Me</span>
@@ -164,7 +154,7 @@ LAST REVIEWED: [14 October 2026]
         <p class="explore-desc">Get in touch to discuss potential collaborations, request engagements or publication, or provide feedback, or contribute to the website.</p>
     </a>
     
-    <a href="newsletter.html" class="explore-card">
+    <a href="/my-website/newsletter.html" class="explore-card">
         <div class="explore-card-top">
             <div class="explore-icon"><i class="fa-solid fa-newspaper"></i></div>
             <span class="explore-title">Newsletter & Updates</span>
@@ -173,7 +163,7 @@ LAST REVIEWED: [14 October 2026]
         <p class="explore-desc">Subscribe to receive periodic updates on new publications, recent blog articles, and ongoing research milestones.</p>
     </a>
     
-    <a href="legal.html" class="explore-card">
+    <a href="/my-website/legal.html" class="explore-card">
         <div class="explore-card-top">
             <div class="explore-icon"><i class="fa-solid fa-scale-balanced"></i></div>
             <span class="explore-title">Legal, Disclaimer, and Privacy</span>
@@ -185,6 +175,7 @@ LAST REVIEWED: [14 October 2026]
       
 
     </div><!-- end .container -->
+    
 
     <!-- ===== JAVASCRIPT LOAD ORDER ===== -->
     
@@ -193,42 +184,6 @@ LAST REVIEWED: [14 October 2026]
     <script src="/my-website/assets/js/footer.js"></script>
     <script src="/my-website/assets/js/back-to-top.js"></script>
     <script src="/my-website/assets/js/search.js"></script>
-
-    <!-- ===== Page specific script ===== -->
-
-    <script>
-    (function() {
-        'use strict';
-
-        const trigger = document.querySelector('.within-page-search-box');
-        if (!trigger) return;
-
-        function openSearch() {
-            // Try using the global search.open method first
-            if (window.search && typeof window.search.open === 'function') {
-                window.search.open();
-                return;
-            }
-
-            // Fallback: click the central search icon in the navbar
-            const icon = document.querySelector('.navbar-icons a[aria-label*="Search"]');
-            if (icon) {
-                icon.click();
-            } else {
-                console.warn('Search trigger not found.');
-            }
-        }
-
-        trigger.addEventListener('click', openSearch);
-        trigger.addEventListener('keydown', function(e) {
-            if (e.key === 'Enter' || e.key === ' ') {
-                e.preventDefault();
-                openSearch();
-            }
-        });
-
-    })();
-</script>
 
 </body>
 </html>
